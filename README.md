@@ -99,17 +99,12 @@ The dataset consists of advertising expenditures on three different marketing pl
 
 
 
-python
-
-pandas
-
-numpy
-
-matplotlib
-
-seaborn
-
-scikit-learn
+* python
+* pandas
+* numpy
+* matplotlib
+* seaborn
+* scikit-learn
 
 
 
